@@ -41,8 +41,6 @@ self.onmessage = async function(event) {
             top_p: llmSettings.top_p || 0.9,
             top_k: llmSettings.top_k || 50,
             frequency_penalty: 0,
-            presence_penalty: 0,
-            repetition_penalty: 1,
             n: 1,
             ignore_eos: false,
             stop: "stop",
