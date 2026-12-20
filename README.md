@@ -1,1 +1,1 @@
-### Thingking Machine (fireworksr)
+### Intuiting Machine (fireworksr)
